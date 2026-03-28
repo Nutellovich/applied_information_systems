@@ -1,0 +1,26 @@
+.header {
+    background: #336462;
+    padding: 10px 20px;
+}
+
+
+.header img {
+    height: 130px;
+}
+
+.single-post {
+    background-color: #fefefe;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #3ac39a;
+}
+
+.single-post h1 {
+    margin-top: 0;
+}
+
+.single-post-info {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}

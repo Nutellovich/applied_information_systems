@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Нужен вход</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}css/register.css">
+    <link rel="icon" href="{{ STATIC_URL }}img/favicon.png" type="image/png">
+</head>
+<body>
+    <div class="header">
+        <img src="{{ STATIC_URL }}img/logo.png" />
+    </div>
+
+    <div class="form-wrapper">
+        <h1 class="form-title">Сначала войдите в аккаунт</h1>
+
+        <div class="form-errors" style="margin-bottom: 20px;">
+            Чтобы создать статью, нужно сначала авторизоваться.
+        </div>
+
+        <div class="back-link">
+            <a href="{% url 'login' %}">Войти</a>
+        </div>
+
+        <div class="back-link">
+            <a href="{% url 'register' %}">Зарегистрироваться</a>
+        </div>
+
+        <div class="back-link">
+            <a href="/">Назад ко всем статьям</a>
+        </div>
+    </div>
+</body>
+</html>

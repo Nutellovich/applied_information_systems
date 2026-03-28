@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}css/login.css">
+</head>
+<body>
+    <div class="header">
+        <img src="{{ STATIC_URL }}img/logo.png" />
+    </div>
+    <div class="login-wrapper">
+        <h1 class="login-title">Вход</h1>
+        <form method="POST" class="login-form">
+            {% csrf_token %}
+            <input type="text" name="username" placeholder="Логин" class="login-input">
+            <input type="password" name="password" placeholder="Пароль" class="login-input">
+
+            <input type="submit" value="Войти" class="login-button">
+        </form>
+        <div class="login-error">
+            {{ error }}
+        </div>
+    </div>
+</body>
+</html>

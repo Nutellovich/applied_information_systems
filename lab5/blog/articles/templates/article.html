@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ post.title }}</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}index.css">
+</head>
+<body>
+    <div class="header">
+        <img src="{{ STATIC_URL }}img/logo.png" />
+    </div>
+    <div class="archive">
+        <div class="back-link">
+            <a href="/">Назад ко всем статьям</a>
+        </div>
+        <div class="single-post">
+            <h1 class="single-post-title">{{ post.title }}</h1>
+            <div class="single-post-info">
+                <span class="single-post-author">{{ post.author.username }}</span>
+                <span class="single-post-date">{{ post.created_date }}</span>
+            </div>
+            <div class="single-post-text">
+                {{ post.text }}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+body {
+ background: #a5dcd1;
+ font-family: Tahoma, Arial, sans-serif;
+ color: #333;
+}
+table {
+ border-collapse: collapse;
+}
+p {
+    font-size: 22px;
+}
+
+h4 {
+    font-size: 14px;
+}
+ul, ol {
+ margin: 0
+}
+table tr td {
+ padding: 5px
+}
+h1 {
+ font-family: "Times New Roman", serif;
+}
+img {
+    height: 30px;
+}
+table {
+    border: 1px solid #336462;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #336462;
+    padding: 8px;
+}

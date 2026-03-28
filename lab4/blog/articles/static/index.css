@@ -1,0 +1,109 @@
+body {
+    background: #f4f7f6;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+.header {
+    background: #336462;
+    padding: 10px 20px;
+}
+
+.header img {
+    height: 60px;
+    border-radius: 15px;
+}
+
+.archive {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.one-post {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.post-title {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+.article-info {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.article-author {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.article-createddate {
+    display: inline-block;
+}
+
+.article-text {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+a,
+a:visited,
+a:link {
+    color: #1b6767;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #336462;
+    text-decoration: underline;
+}
+
+.back-link {
+    margin-bottom: 15px;
+}
+
+.back-link a {
+    font-size: 14px;
+}
+
+.single-post {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.single-post-title {
+    margin: 0 0 15px 0;
+    font-size: 28px;
+    color: #222;
+}
+
+.single-post-info {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.single-post-author {
+    margin-right: 12px;
+    font-weight: bold;
+}
+
+.single-post-date {
+    font-style: italic;
+}
+
+.single-post-text {
+    font-size: 16px;
+    line-height: 1.6;
+}

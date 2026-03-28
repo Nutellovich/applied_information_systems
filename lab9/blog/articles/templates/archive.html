@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Архив всех статей</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}css/index.css">
+    <link rel="icon" href="{{ STATIC_URL }}img/favicon.png" type="image/png">
+</head>
+<body>
+    <div class="header">
+        <div class="header-info">
+            <div class="logo-title">
+                <img src="{{ STATIC_URL }}img/logo.png" class="site-logo" />
+                <p class="service-title">Коллективный блог</p>
+            </div>
+            <div class="text-under-title">
+                Здесь собраны все статьи, когда-либо опубликованные на этом сайте.<br>Вы можете выбрать любую из них и прочитать,<br>а также создать свою собственную статью, нажав на кнопку "Создать статью"
+            </div>
+            <div class="header-text-area">
+                {% if user.is_authenticated %}
+                <div class="text-under-title" style="margin-bottom: 10px;">Вы вошли как {{ user.username }}</div>
+                <form method="POST" action="{% url 'logout' %}">
+                    {% csrf_token %}
+                    <button class="logout-btn">Выход</button>
+                </form>
+                {% else %}
+                <div class="header-text-area-a">
+                    <a href="{% url 'register' %}" class="header-link">Регистрация</a>
+                    <a href="{% url 'login' %}" class="header-link">Вход</a>
+                </div>
+                {% endif %}
+            </div>
+            <div class="icons-for-parallax">
+                <img class="icon-for-parallax-first" src="{{ STATIC_URL }}img/article-icon-for-parallax.png" />
+                <img class="icon-for-parallax-second" src="{{ STATIC_URL }}img/article-icon-for-parallax.png" />
+                <img class="icon-for-parallax-third" src="{{ STATIC_URL }}img/article-icon-for-parallax.png" />
+                <img class="icon-for-parallax-fourth" src="{{ STATIC_URL }}img/boy.png" />
+            </div>
+        </div>
+    </div>
+
+    <div class="archive">
+        <div class="back-link">
+            <a href="{% url 'create_post' %}">Создать статью</a>
+        </div>
+
+        {% for post in posts %}
+            <div class="one-post">
+                <div class="article-title">
+                    <a href="{% url 'get_article' post.id %}">
+                        {{ post.title }}
+                    </a>
+                    <button class="fold-button">Свернуть</button>
+                </div>
+
+                <div class="article-info">
+                    <div class="article-author">{{ post.author.username }}</div>
+                    <div class="article-createddate">{{ post.created_date }}</div>
+                </div>
+
+                <p class="article-text">{{ post.get_excerpt }}</p>
+                <div class="one-post-shadow"></div>
+            </div>
+        {% endfor %}
+    </div>
+
+    <script src="{{ STATIC_URL }}js/jquery-4.0.0.min.js"></script>
+    <script src="{{ STATIC_URL }}js/highlight-post.js"></script>
+    <script src="{{ STATIC_URL }}js/fold-post.js"></script>
+    <script src="{{ STATIC_URL }}js/parallax.js"></script>
+</body>
+</html>

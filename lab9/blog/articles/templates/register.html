@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}css/register.css">
+    <link rel="icon" href="{{ STATIC_URL }}img/favicon.png" type="image/png">
+</head>
+<body>
+    <div class="header">
+        <img src="{{ STATIC_URL }}img/logo.png" />
+    </div>
+    <div class="form-wrapper">
+        <div class="back-link">
+            <a href="/">Назад ко всем статьям</a>
+        </div>
+        <h1 class="form-title">Регистрация</h1>
+        <form method="POST" class="post-form">
+            {% csrf_token %}
+            <input type="text" name="username" placeholder="Логин" value="{{ form.username }}" class="form-input">
+            <input type="email" name="email" placeholder="Email" value="{{ form.email }}" class="form-input">
+            <input type="password" name="password" placeholder="Пароль" class="form-input">
+            <input type="submit" value="Зарегистрироваться" class="form-button">
+        </form>
+        <div class="form-errors">
+            {{ form.errors }}
+        </div>
+    </div>
+</body>
+</html>
